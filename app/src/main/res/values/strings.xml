@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Explorateur de Capteurs</string>
+
+    <!-- Informations techniques des capteurs -->
+    <string name="sensor_id">ID : %s</string>
+    <string name="sensor_name">Nom : %s</string>
+    <string name="sensor_vendor">Vendeur : %s</string>
+    <string name="sensor_version">Version : %s</string>
+    <string name="sensor_type_string">Type (Texte) : %s</string>
+    <string name="sensor_type_int">Type (Int) : %d</string>
+    <string name="sensor_resolution">Résolution : %.4f</string>
+    <string name="sensor_power">Consommation : %.2f mA</string>
+    <string name="sensor_range">Plage Max : %.2f</string>
+    <string name="sensor_delay">Délai Min : %d µs</string>
+
+    <!-- Messages d'état -->
+    <string name="waiting_data">Chargement des données...</string>
+    <string name="sensor_unavailable">Capteur non détecté sur cet appareil.</string>
+    <string name="simulation_active">Mode simulation (Capteur virtuel)</string>
+    <string name="permission_denied">Permission ACTIVITY_RECOGNITION requise.</string>
+
+    <!-- Valeurs de mesures -->
+    <string name="detected_value">Valeur : %s</string>
+    <string name="axis_x">X : %.3f</string>
+    <string name="axis_y">Y : %.3f</string>
+    <string name="axis_z">Z : %.3f</string>
+    <string name="magnitude">Norme (L) : %.3f</string>
+    <string name="graph_range">Min : %.2f | Max : %.2f</string>
+
+    <!-- Podomètre -->
+    <string name="steps_since_boot">Total (Boot) : %d</string>
+    <string name="steps_session">Session : %d</string>
+
+    <!-- Boussole -->
+    <string name="compass_direction">Angle : %.1f°</string>
+    <string name="dir_north">Nord</string>
+    <string name="dir_north_east">Nord-Est</string>
+    <string name="dir_east">Est</string>
+    <string name="dir_south_east">Sud-Est</string>
+    <string name="dir_south">Sud</string>
+    <string name="dir_south_west">Sud-Ouest</string>
+    <string name="dir_west">Ouest</string>
+    <string name="dir_north_west">Nord-Ouest</string>
+
+    <!-- Reconnaissance d'activité -->
+    <string name="activity_detected">Activité : %s</string>
+    <string name="act_calibration">Calibrage...</string>
+    <string name="act_jumping">Sauts</string>
+    <string name="act_walking">Marche</string>
+    <string name="act_flat">À plat</string>
+    <string name="act_standing_sitting">Position Verticale</string>
+    <string name="act_stable">Immobile</string>
+
+    <!-- Titres des menus -->
+    <string name="menu_list">Liste</string>
+    <string name="menu_temp">Température</string>
+    <string name="menu_hum">Humidité</string>
+    <string name="menu_prox">Proximité</string>
+    <string name="menu_mag">Champ Magnétique</string>
+    <string name="menu_accel">Accéléromètre</string>
+    <string name="menu_grav">Gravité</string>
+    <string name="menu_gyro">Gyroscope</string>
+    <string name="menu_steps">Pas</string>
+    <string name="menu_compass">Boussole</string>
+    <string name="menu_activity">Reconnaissance</string>
+</resources>

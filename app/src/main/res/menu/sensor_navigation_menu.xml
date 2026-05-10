@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_list"
+            android:title="@string/menu_list" />
+        <item
+            android:id="@+id/nav_temp"
+            android:title="@string/menu_temp" />
+        <item
+            android:id="@+id/nav_hum"
+            android:title="@string/menu_hum" />
+        <item
+            android:id="@+id/nav_prox"
+            android:title="@string/menu_prox" />
+        <item
+            android:id="@+id/nav_mag"
+            android:title="@string/menu_mag" />
+        <item
+            android:id="@+id/nav_accel"
+            android:title="@string/menu_accel" />
+        <item
+            android:id="@+id/nav_grav"
+            android:title="@string/menu_grav" />
+        <item
+            android:id="@+id/nav_gyro"
+            android:title="@string/menu_gyro" />
+        <item
+            android:id="@+id/nav_steps"
+            android:title="@string/menu_steps" />
+        <item
+            android:id="@+id/nav_compass"
+            android:title="@string/menu_compass" />
+        <item
+            android:id="@+id/nav_activity"
+            android:title="@string/menu_activity" />
+    </group>
+</menu>
